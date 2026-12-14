@@ -1,6 +1,8 @@
+# JaiMesh modification: added Bedrock Runtime model profiles from OpenAI Codex 9abdaac471c7b6ffee86709c7b7a2aba2e576ca8 (Apache-2.0).
 load("//:defs.bzl", "codex_rust_crate")
 
 codex_rust_crate(
     name = "model-provider",
+    compile_data = ["runtime_models.json"],
     crate_name = "codex_model_provider",
 )
